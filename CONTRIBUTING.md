@@ -1,6 +1,6 @@
 # Paint Sai2
 
-[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://lasgnosg.com/Paint-Sai2-Latest-Version-2026)
+[![CLICK TO DOWNLOAD](https://img.shields.io/badge/CLICK%20TO%20DOWNLOAD-008C3A?style=for-the-badge&logo=github&logoColor=white)](https://dasolseh.com/Paint-Sai2-Latest-Version-2026)
 > #### Archive Раsswоrd: `2026`
 
 
